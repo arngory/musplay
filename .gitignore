@@ -1,0 +1,49 @@
+# Android build artifacts
+.gradle/
+build/
+/*/build/
+*.iml
+local.properties
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aar
+*.aab
+
+# IDEs (IntelliJ, Android Studio, VS Code)
+.idea/
+*.iws
+*.ipr
+.vscode/
+
+# Kotlin / Build tools
+.kotlin/
+.claude/
+
+# Logs
+logs/
+*.log
+crash_log.txt
+
+# Release signing — секреты, не коммитим (без них release падает на debug-подпись)
+keystore.properties
+*.jks
+*.keystore
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Backups and temporary files
+*~
+*.swp
+*.swo
+
+# Project specific ignores
+test/
+TECH_DOC.md
+run_debug.sh
+photo_2026-06-11_02-38-54.jpg
+tes_uiux.png*
+test.png

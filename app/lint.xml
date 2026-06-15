@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Ignore the IconLocation for the Tile preview images -->
+    <issue id="IconLocation">
+        <ignore path="res/drawable/tile_preview.png" />
+        <ignore path="res/drawable-round/tile_preview.png" />
+    </issue>
+    <!-- core-ktx 1.19.0 требует compileSdk 37; AGP 9.2 и установленный SDK — максимум 36.
+         Снять, когда поднимем compileSdk. -->
+    <issue id="GradleDependency">
+        <ignore regexp="androidx.core:core-ktx" />
+    </issue>
+    <!-- SquareAndRoundTilePreviews требует превью тайла и в drawable, и в drawable-round;
+         у нас оно одно и то же — дубликат осознанный. -->
+    <issue id="IconDuplicatesConfig">
+        <ignore regexp="tile_preview" />
+    </issue>
+</lint>
